@@ -1,0 +1,41 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: bisque;
+}
+h1 {
+    font-size: 30px;
+}
+h2 {
+    font-size: 25px;
+}
+h3 {
+    font-size: 20px;
+}
+p {
+    font-size: 16px;
+}
+img {
+    width: 360px;
+    height: 200px;
+    border: 4xp solid white;
+}
+a {
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+    color: green;
+}
+table, tr, td, th {
+    border-collapse: separate;
+    border: 2px solid black;
+    padding: 5px;
+    margin: 5px;
+}
+th {
+    background-color: red;
+    color: white;
+}
+.radfärg {
+    background-color: greenyellow;
+}
